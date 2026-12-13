@@ -10,7 +10,33 @@
 
 ## About TotalClean
 
-TotalClean is a free Android phone cleaner that tells the truth about space. Every figure is measured after the clean, your own files wait 30 days in a safety bin, and nothing about you is collected. No adverts.
+TotalClean clears junk, finds the big and duplicate files, and puts anything personal in a 30-day bin first, so a clean-up can be undone.
+
+### Cleaning
+
+- **Quick Clean:** Caches, advert caches, empty folders, spare install files and leftovers from removed apps.
+- **Deep Clean:** Clears every app's hidden cache in one go, then measures how much really went.
+- **Safety bin:** Anything of yours that is removed waits 30 days and goes back with one tap.
+- **Automatic cleaning and rules:** Off until you switch it on. Junk only, overnight, plus rules such as screenshots older than 30 days.
+
+### Photos and media
+
+- **Similar shots:** The sharpest picked out, with blurred, dark and duplicate photos found for you.
+- **Swipe review and Photo Optimiser:** Keep or remove with a swipe, and shrink photos you want to keep.
+- **Chat media:** Clear chat pictures, videos and voice notes by type.
+
+### Space
+
+- **Google Drive:** Move files to a tidy folder in your own Drive. Each is checked against its Drive copy before it is offered for removal.
+- **Storage forecast:** How fast storage is filling, when it will be full, and which apps are growing.
+- **Storage map:** Walk through storage folder by folder.
+
+### Phone
+
+- **Sleep Mode:** Stops the apps you choose. Messaging, alarm, banking, health and security apps start off protected.
+- **Vault:** Finds photos of passports, bank cards and other papers and locks them away behind a PIN only you know.
+- **Security tips:** Checks of the phone's own settings, each with a button to the fix.
+- **Widget and quick tile:** Free space on the home screen and a one-tap clean.
 
 ## Download the TotalClean APK
 
